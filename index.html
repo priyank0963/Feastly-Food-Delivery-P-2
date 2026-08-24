@@ -3,210 +3,407 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Feastly</title>
+    <title>Feastly | Frozen Ready-to-Eat Meals</title>
+    <link rel="icon" href="favicon.png" />
     <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
   </head>
   <body id="top">
-    <header>
-      <nav>
-        <!-- Brand logo -->
-        <img
-          src="Images/ChatGPT Image May 19, 2026, 12_15_03 PM.png"
-          alt="Brand logo"
-          width="150px"
-        />
-        <!-- Desktop menu -->
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="">All</a></li>
-          <li><a href="">Products</a></li>
-          <li><a href="">Vaggies</a></li>
-          <li><a href="">About us</a></li>
-          <li><a href="">Whome we serve</a></li>
-          <li><a href="">Contact us</a></li>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Feastly home">
+          <img
+            src="Images/ChatGPT Image May 19, 2026, 12_15_03 PM.png"
+            alt="Feastly logo"
+          />
+        </a>
+
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#serve">Whom we serve</a></li>
+          <li><a href="#contact">Contact us</a></li>
         </ul>
 
-        <!-- Desktop items -->
-        <div class="Desktop-icon-links">
-          <a href="#" aria-label="Shopping cart">
-            <img src="Images/shopping-cart.png" alt="" />
-          </a>
-          <a href="#" aria-label="Search cart">
+        <div class="desktop-actions">
+          <button class="icon-btn" type="button" data-open-search aria-label="Search products">
             <img src="Images/search-interface-symbol.png" alt="" />
-          </a>
-
-          <a href="" class="sign-in">Sign in</a>
+          </button>
+          <button class="icon-btn cart-button" type="button" data-open-cart aria-label="Shopping cart">
+            <img src="Images/shopping-cart.png" alt="" />
+            <span class="cart-count" data-cart-count>0</span>
+          </button>
+          <button class="sign-in" type="button" data-open-signin>Sign in</button>
         </div>
 
-        <!-- Mobile items -->
         <div class="mobile-actions">
-          <a href="#" class="mobile-cart" aria-label="Shopping cart">
+          <button class="icon-btn" type="button" data-open-search aria-label="Search products">
+            <img src="Images/search-interface-symbol.png" alt="" />
+          </button>
+          <button class="icon-btn cart-button" type="button" data-open-cart aria-label="Shopping cart">
             <img src="Images/shopping-cart.png" alt="" />
-          </a>
-
-          <button class="menu-btn" aria-label="Open menu">☰</button>
+            <span class="cart-count" data-cart-count-mobile>0</span>
+          </button>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
       </nav>
     </header>
 
+    <div class="mobile-menu" data-mobile-menu>
+      <a href="#top">Home</a>
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About us</a>
+      <a href="#serve">Whom we serve</a>
+      <a href="#contact">Contact us</a>
+      <button type="button" data-open-signin>Sign in</button>
+    </div>
+
     <main>
-        <section class="front-page">
-            <div class="delivery-intruction">
-                DELIVERY IS CURRENTLY AVAILABLE IN MUMBAI FOR PIN CODES STARTING WITH 400XXX
-            </div>
-            <Div class="text-of-page">
-                <h1>Welcome to Feastly</h1>
-                <p>Home to the Fresh-est Ready-to-Eat Frozen Foods</p>
-                <a href="#" class="Explore-menu">Explore Menu</a>
-            </Div>
-        </section>
-        <section class="about">
-            <h1>Feastly</h1>
-            <h2>YOUR COMMITED PARTNER FOR TASTE BHI, HEALTH BHI</h2>
-            <p>Feastly is your go-to destination for frozen ready-to-eat vegetarian food in India, offering a delicious and wholesome range of plant-based delights. From crispy veg kebabs and cheesy nuggets to flavorful spring rolls, stuffed parathas, and premium veggie snacks, our products bring you the perfect balance of taste and nutrition. Whether you're enjoying a quick snack or sharing a meal with family and friends, Feastly delivers mouth-watering convenience in every bite. </p>
-        </section>
-        <section class="products">
-            <h2>Best Selling Products</h2>
-            <div class="all-products">
-            <div class="product-list">
-            <div class="product">
-                <div class="img-desctiption">
-                <img src="Images/cremmy paneer.png" alt="Food image" >
-                <a href="#">Creamy panner curry</a>
-                </div>
-                <div class="price-cart">
-                <p>₹ 379.00</p>
-                <a href="#"><img src="Images/shopping-cart.png " alt="" ></a>
-                </div>
-            </div>
-            </div>
-            <div class="product-list">
-            <div class="product">
-                <div class="img-desctiption">
-                <img src="Images/channa-masala.png" alt="Food image" >
-                <a href="#">Chana Masala </a>
-                </div>
-                <div class="price-cart">
-                <p>₹ 280.00</p>
-                <a href="#"><img src="Images/shopping-cart.png " alt="" ></a>
-                </div>
-            </div>
-            </div>
-            <div class="product-list">
-            <div class="product">
-                <div class="img-desctiption">
-                <img src="Images/potato.png" alt="Food image" >
-                <a href="#">Mixed Vegetable Curry</a>
-                </div>
-                <div class="price-cart">
-                <p>₹ 333.00</p>
-                <a href="#"><img src="Images/shopping-cart.png " alt="" ></a>
-                </div>
-            </div>
-            </div>
-            <div class="product-list">
-            <div class="product">
-                <div class="img-desctiption">
-                <img src="Images/saag-panne.png" alt="Food image" >
-                <a href="#">Saag panner </a>
-                </div>
-                <div class="price-cart">
-                <p>₹ 420.00</p>
-                <a href="#"><img src="Images/shopping-cart.png " alt="" ></a>
-                </div>
-            </div>
-            </div>
-            </div>
-        </section>
-        <section class="about-customer">
-            <p>Our commitment to the Taste and Health of our products is sacrosanct. This is a direct result of adhering to the highest standards of quality and service for our esteemed customers.</p>
+      <section class="front-page" aria-labelledby="hero-title">
+        <div class="delivery-instruction">
+          Delivery is currently available in Mumbai for pin codes starting with 400xxx
+        </div>
+        <div class="text-of-page">
+          <p class="eyebrow">Fresh frozen meals, ready in minutes</p>
+          <h1 id="hero-title">Welcome to Feastly</h1>
+          <p>Home to fresh ready-to-eat frozen foods</p>
+          <div class="hero-actions">
+            <a href="#products" class="primary-btn">Explore menu</a>
+            <button class="secondary-btn" type="button" data-open-pincode>Check delivery</button>
+          </div>
+        </div>
+      </section>
 
-        </section>
-        <section class="where-we-deliver">
-            <h2>Customers We Cater To</h2>
-            <div class="box-flex">
-                <div class="Services">
-                    <img src="Images/Consumers.png" alt="Consumer icon">
-                    <h3>Direct Consumers</h3>
-                    <p>Boost your at-home dining experience with our easy-to-prepare frozen delicacies. These tantalizing meals range from crunchy appetizers to savory entrees, treating your taste buds with a gourmet experience.</p>
-                </div>
-                <div class="Services">
-                    <img src="Images/Hotel.png" alt="Hotel icon">
-                    <h3>Hotels, Restaurants, Caterers</h3>
-                    <p>Rejoice in the ease of effortless food preparation without compromising on taste or quality. Our easy-to-prepare treats make food preparation seamless, enabling you to focus on delivering outstanding dining experiences to your customers.</p>
-                </div>
-                <div class="Services">
-                    <img src="Images/Distributor.png" alt="Distributor icon">
-                    <h3>Retailers & Distributors</h3>
-                    <p>Our frozen food items are convenient to transport and store, and they provide high-quality flavor at reasonable costs. Grow your business with us by serving the desires of your consumers in the most efficient way possible.</p>
-                </div>
+      <section class="about" id="about">
+        <h2>Feastly</h2>
+        <h3>Your committed partner for taste bhi, health bhi</h3>
+        <p>
+          Feastly is your go-to destination for frozen ready-to-eat vegetarian food in India,
+          offering a delicious and wholesome range of plant-based delights. From crispy veg
+          kebabs and cheesy nuggets to flavorful curries and premium snacks, our products bring
+          you the right balance of taste, convenience, and comfort.
+        </p>
+      </section>
+
+      <section class="products" id="products">
+        <div class="section-heading">
+          <span>Best sellers</span>
+          <h2>Order Feastly favorites</h2>
+        </div>
+
+        <div class="product-tools">
+          <div class="filter-buttons" aria-label="Product filters">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="curry">Curries</button>
+            <button class="filter-btn" type="button" data-filter="paneer">Paneer</button>
+            <button class="filter-btn" type="button" data-filter="meal">Meals</button>
+          </div>
+          <label class="sort-control">
+            Sort
+            <select data-sort-products>
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="all-products" data-product-grid>
+          <article class="product" data-category="paneer curry" data-name="Creamy paneer curry" data-price="379">
+            <div class="img-description">
+              <img src="Images/cremmy paneer.png" alt="Creamy paneer curry" />
+              <h3>Creamy paneer curry</h3>
             </div>
-            <a href="#" class="partner-btn">Partne with us!</a>
-        </section>
-        <section class="categories">
-            <h3>Categories</h3>
-            <div class="catlog">
-                <div class="catlog-df">
-                    <div class="item">
-                        <img src="Images/channa-masala.png" alt="catlog image">
-                        <h2>Chana Masala</h2>
-                        <p>Gourmet treats for a fast snack or crowd-pleasing appetizers at your next party</p>
-                    </div>
-                    <div class="item1">
-                        <img src="Images/cremmy paneer.png" alt="catlog image">
-                        <h2>Creamy panner curry</h2>
-                        <p>Gourmet treats for a fast snack or crowd-pleasing appetizers at your next party</p>
-                    </div>
-                    <div class="item2">
-                        <img src="Images/potato.png" alt="catlog image">
-                        <h2>Mixed Vegetable Curry</h2>
-                        <p>Gourmet treats for a fast snack or crowd-pleasing appetizers at your next party</p>
-                    </div>
-                    <div class="item3">
-                        <img src="Images/saag-panne.png" alt="catlog image">
-                        <h2>Saag panner</h2>
-                        <p>Gourmet treats for a fast snack or crowd-pleasing appetizers at your next party</p>
-                    </div>
-                </div>
+            <div class="product-meta">
+              <p>Rich gravy with soft paneer cubes</p>
+              <span>Ready in 8 min</span>
             </div>
-        </section>
+            <div class="price-cart">
+              <p>Rs. 379.00</p>
+              <button type="button" data-add-cart>
+                <img src="Images/shopping-cart.png" alt="" />
+                Add
+              </button>
+            </div>
+          </article>
+
+          <article class="product" data-category="curry meal" data-name="Chana masala" data-price="280">
+            <div class="img-description">
+              <img src="Images/channa-masala.png" alt="Chana masala" />
+              <h3>Chana masala</h3>
+            </div>
+            <div class="product-meta">
+              <p>Slow-cooked chickpeas with spices</p>
+              <span>Ready in 7 min</span>
+            </div>
+            <div class="price-cart">
+              <p>Rs. 280.00</p>
+              <button type="button" data-add-cart>
+                <img src="Images/shopping-cart.png" alt="" />
+                Add
+              </button>
+            </div>
+          </article>
+
+          <article class="product" data-category="curry meal" data-name="Mixed vegetable curry" data-price="333">
+            <div class="img-description">
+              <img src="Images/potato.png" alt="Mixed vegetable curry" />
+              <h3>Mixed vegetable curry</h3>
+            </div>
+            <div class="product-meta">
+              <p>Comforting vegetables in homestyle gravy</p>
+              <span>Ready in 9 min</span>
+            </div>
+            <div class="price-cart">
+              <p>Rs. 333.00</p>
+              <button type="button" data-add-cart>
+                <img src="Images/shopping-cart.png" alt="" />
+                Add
+              </button>
+            </div>
+          </article>
+
+          <article class="product" data-category="paneer curry meal" data-name="Saag paneer" data-price="420">
+            <div class="img-description">
+              <img src="Images/saag-panne.png" alt="Saag paneer" />
+              <h3>Saag paneer</h3>
+            </div>
+            <div class="product-meta">
+              <p>Spinach gravy with premium paneer</p>
+              <span>Ready in 8 min</span>
+            </div>
+            <div class="price-cart">
+              <p>Rs. 420.00</p>
+              <button type="button" data-add-cart>
+                <img src="Images/shopping-cart.png" alt="" />
+                Add
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-customer">
+        <p>
+          Our commitment to taste and health is sacrosanct. Every pack follows high standards
+          of quality, storage, and service for customers who want reliable food without losing
+          the joy of a proper meal.
+        </p>
+      </section>
+
+      <section class="where-we-deliver" id="serve">
+        <div class="section-heading">
+          <span>Who we serve</span>
+          <h2>Customers we cater to</h2>
+        </div>
+        <div class="box-flex">
+          <article class="service">
+            <img src="Images/Consumers.png" alt="Consumer icon" />
+            <h3>Direct consumers</h3>
+            <p>
+              Boost your at-home dining experience with easy-to-prepare frozen delicacies,
+              from crunchy appetizers to savory entrees.
+            </p>
+          </article>
+          <article class="service">
+            <img src="Images/Hotel.png" alt="Hotel icon" />
+            <h3>Hotels, restaurants, caterers</h3>
+            <p>
+              Make food preparation seamless without compromising on taste or quality, so your
+              team can focus on the dining experience.
+            </p>
+          </article>
+          <article class="service">
+            <img src="Images/Distributor.png" alt="Distributor icon" />
+            <h3>Retailers and distributors</h3>
+            <p>
+              Our frozen food items are easy to store, convenient to transport, and built for
+              reliable flavor at reasonable costs.
+            </p>
+          </article>
+        </div>
+        <button class="partner-btn" type="button" data-open-partner>Partner with us</button>
+      </section>
+
+      <section class="categories" id="categories">
+        <div class="section-heading">
+          <span>Categories</span>
+          <h2>Choose your comfort plate</h2>
+        </div>
+        <div class="catalog">
+          <article class="catalog-item">
+            <img src="Images/channa-masala.png" alt="Chana masala" />
+            <h3>Chana masala</h3>
+            <p>Gourmet treats for fast snacks or crowd-pleasing appetizers at your next party.</p>
+          </article>
+          <article class="catalog-item">
+            <img src="Images/cremmy paneer.png" alt="Creamy paneer curry" />
+            <h3>Creamy paneer curry</h3>
+            <p>A rich paneer favorite that brings restaurant-style comfort to your freezer.</p>
+          </article>
+          <article class="catalog-item">
+            <img src="Images/potato.png" alt="Mixed vegetable curry" />
+            <h3>Mixed vegetable curry</h3>
+            <p>Balanced, wholesome vegetables for quick lunches, dinners, and shared meals.</p>
+          </article>
+          <article class="catalog-item">
+            <img src="Images/saag-panne.png" alt="Saag paneer" />
+            <h3>Saag paneer</h3>
+            <p>Soft paneer in a spinach-rich gravy for a familiar, nourishing plate.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-strip" id="contact">
+        <div>
+          <span>Need help choosing?</span>
+          <h2>Talk to the Feastly team</h2>
+        </div>
+        <button class="primary-btn" type="button" data-open-contact>Contact us</button>
+      </section>
     </main>
+
     <footer>
-        <div class="foot-items">
-            <div class="foot-txt">
-                <p>Quickbites offers a wide range of frozen ready-to-eat foods, including chicken and mutton kebabs, chicken sausages, and salamis in an eclectic variety of tastes.</p>
-            </div>
-            <div class="call">
-                <p>Call us:</p>
-                <a href="tel:+918780193147">+918780193147</a>
-            </div>
-            <div class="mail">
-                <p>Send us a message</p>
-                <a href="https://mail.google.com/mail/?view=cm&to=priyankyadav0333@gmail.com&su=Hello&body=I want to contact you" target="_main">Priyankyadav@gmail.com</a>
-            </div>
+      <div class="foot-items">
+        <div class="foot-text">
+          <p>
+            Feastly offers frozen ready-to-eat vegetarian meals made for busy homes, food
+            businesses, and quick comfort cravings.
+          </p>
         </div>
-        <div class="all-links">
-            <a href="#">Cancellation Policy</a>
-            <a href="#">Billing Terms</a>
-            <a href="#">Terms of Services </a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Products Range </a>
-            <a href="#">Veg Starters</a>
-            <a href="#">Veg Kebabs</a>
-            <a href="#">Paneer Delights</a>
-            <a href="#">Veg Snacks</a>
-            <a href="#">Healthy Veg Meals</a>                                                  
+        <div class="footer-column">
+          <p>Call us</p>
+          <a href="tel:+918780193147">+91 87801 93147</a>
         </div>
-
-        <div class="up">
-        <a href="#top">^</a>
+        <div class="footer-column">
+          <p>Send us a message</p>
+          <a href="mailto:priyankyadav0333@gmail.com">Priyankyadav@gmail.com</a>
         </div>
-        <div class="line">
-        </div>
-
-        <div class="logo-of-brand">
-            <img src="Images/ChatGPT Image May 19, 2026, 12_15_03 PM.png" alt="">
-        </div>
+      </div>
+      <div class="all-links">
+        <a href="#">Cancellation Policy</a>
+        <a href="#">Billing Terms</a>
+        <a href="#">Terms of Services</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#products">Products Range</a>
+        <a href="#categories">Paneer Delights</a>
+      </div>
+      <a class="up" href="#top" aria-label="Back to top">↑</a>
+      <div class="line"></div>
+      <div class="logo-of-brand">
+        <img src="Images/ChatGPT Image May 19, 2026, 12_15_03 PM.png" alt="Feastly logo" />
+      </div>
     </footer>
+
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true" aria-label="Shopping cart">
+      <div class="drawer-header">
+        <h2>Your cart</h2>
+        <button type="button" class="close-btn" data-close-cart aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" data-cart-items></div>
+      <div class="cart-empty" data-cart-empty>Your cart is empty. Add a Feastly favorite to start.</div>
+      <div class="cart-summary">
+        <div>
+          <span>Total</span>
+          <strong data-cart-total>Rs. 0.00</strong>
+        </div>
+        <button type="button" class="primary-btn" data-checkout>Checkout</button>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop" data-modal-backdrop></div>
+
+    <dialog class="site-modal" data-search-modal>
+      <button class="close-btn" type="button" data-close-modal aria-label="Close search">×</button>
+      <h2>Search products</h2>
+      <input type="search" data-search-input placeholder="Try paneer, curry, chana..." />
+      <div class="search-results" data-search-results></div>
+    </dialog>
+
+    <dialog class="site-modal" data-signin-modal>
+      <button class="close-btn" type="button" data-close-modal aria-label="Close sign in">×</button>
+      <h2>Welcome back</h2>
+      <form data-signin-form>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" minlength="6" placeholder="Minimum 6 characters" required />
+        </label>
+        <button class="primary-btn" type="submit">Sign in</button>
+        <p class="form-message" data-signin-message></p>
+      </form>
+    </dialog>
+
+    <dialog class="site-modal" data-pincode-modal>
+      <button class="close-btn" type="button" data-close-modal aria-label="Close delivery checker">×</button>
+      <h2>Check delivery</h2>
+      <form data-pincode-form>
+        <label>
+          Mumbai pin code
+          <input type="text" name="pincode" inputmode="numeric" maxlength="6" placeholder="400001" required />
+        </label>
+        <button class="primary-btn" type="submit">Check now</button>
+        <p class="form-message" data-pincode-message></p>
+      </form>
+    </dialog>
+
+    <dialog class="site-modal" data-contact-modal>
+      <button class="close-btn" type="button" data-close-modal aria-label="Close contact form">×</button>
+      <h2>Contact Feastly</h2>
+      <form data-contact-form>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Tell us what you need" required></textarea>
+        </label>
+        <button class="primary-btn" type="submit">Send message</button>
+        <p class="form-message" data-contact-message></p>
+      </form>
+    </dialog>
+
+    <dialog class="site-modal" data-partner-modal>
+      <button class="close-btn" type="button" data-close-modal aria-label="Close partner form">×</button>
+      <h2>Partner with Feastly</h2>
+      <form data-partner-form>
+        <label>
+          Business name
+          <input type="text" name="business" placeholder="Hotel, store, distributor..." required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="+91..." required />
+        </label>
+        <label>
+          Requirement
+          <select name="requirement" required>
+            <option value="">Select one</option>
+            <option>Restaurant supply</option>
+            <option>Retail distribution</option>
+            <option>Bulk event order</option>
+          </select>
+        </label>
+        <button class="primary-btn" type="submit">Request callback</button>
+        <p class="form-message" data-partner-message></p>
+      </form>
+    </dialog>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
   </body>
 </html>
